@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ANIKA SPORTS | Sports Collection</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    background: #101010;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+/* MAIN BANNER */
+
+.banner {
+    min-height: 450px;
+
+    background:
+    linear-gradient(90deg,
+    rgba(0,0,0,0.85),
+    rgba(0,0,0,0.15)),
+    url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1600")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    color: white;
+}
+
+.banner-content {
+    max-width: 520px;
+}
+
+.tagline {
+    color: #dfff00;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.banner h1 {
+    font-size: 50px;
+    line-height: 1.1;
+    margin: 18px 0;
+}
+
+.banner p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.shop-btn {
+    display: inline-block;
+    background: #dfff00;
+    color: black;
+    text-decoration: none;
+    padding: 14px 25px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* SECTION */
+
+.section {
+    padding: 50px 6%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+/* CATEGORY */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.category {
+    height: 240px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #222;
+}
+
+.category img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.category:hover img {
+    transform: scale(1.08);
+}
+
+.category h3 {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 2px 5px black;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    border-radius: 9px;
+    overflow: hidden;
+    padding-bottom: 18px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product h3 {
+    font-size: 16px;
+    margin: 13px 12px 8px;
+}
+
+.price {
+    margin: 0 12px 13px;
+    font-weight: bold;
+}
+
+.product button {
+    margin-left: 12px;
+    background: #111;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background: #444;
+}
+
+/* OFFER */
+
+.offer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.offer h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.offer p {
+    color: #ddd;
+}
+
+/* FOOTER */
+
+footer {
+    background: #080808;
+    color: #aaa;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    header {
+        padding: 16px 4%;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 12px;
+    }
+
+    .banner {
+        min-height: 350px;
+        padding: 35px 6%;
+    }
+
+    .banner h1 {
+        font-size: 34px;
+    }
+
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .category {
+        height: 170px;
+    }
+
+    .category h3 {
+        font-size: 19px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product img {
+        height: 170px;
+    }
+
+    .section {
+        padding: 35px 4%;
+    }
+}
+
+@media(max-width: 380px) {
+
+    nav a {
+        margin-left: 5px;
+        font-size: 11px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">ANIKA SPORTS</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="sports.html">Sports</a>
+        <a href="cosmetics.html">Cosmetics</a>
+    </nav>
+
+</header>
+
+<!-- MAIN BANNER -->
+
+<section class="banner">
+
+    <div class="banner-content">
+
+        <span class="tagline">
+            ANIKA SPORTS COLLECTION
+        </span>
+
+        <h1>PLAY HARD.<br>LIVE ACTIVE.</h1>
+
+        <p>
+            Discover sports equipment, fitness accessories
+            and stylish sportswear for every game.
+        </p>
+
+        <a href="#categories" class="shop-btn">
+            EXPLORE COLLECTION
+        </a>
+
+    </div>
+
+</section>
+
+<!-- SPORTS CATEGORIES -->
+
+<section class="section" id="categories">
+
+    <div class="section-title">
+        <h2>Shop By Sports Category</h2>
+        <p>Everything you need for your favourite game</p>
+    </div>
+
+    <div class="categories">
+
+        <div class="category">
+            <img
+            src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=600"
+            alt="Cricket">
+            <h3>Cricket</h3>
+        </div>
+
+        <div class="category">
+            <img
+            src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=600"
+            alt="Badminton">
+            <h3>Badminton</h3>
+        </div>
+
+        <div class="category">
+            <img
+            src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600"
+            alt="Football">
+            <h3>Football</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRENDING PRODUCTS -->
+
+<section class="section" id="products">
+
+    <div class="section-title">
+        <h2>Trending Sports Products</h2>
+        <p>Explore our sports collection</p>
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+            <img
+            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+            alt="Sports T-shirt">
+
+            <h3>Sports T-Shirt</h3>
+            <p class="price">₹299</p>
+
+            <button onclick="orderProduct('Sports T-Shirt')">
+                Buy Now
+            </button>
+        </div>
+
+        <div class="product">
+            <img
+            src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=500"
+            alt="Cricket Equipment">
+
+            <h3>Cricket Equipment</h3>
+            <p class="price">₹599</p>
+
+            <button onclick="orderProduct('Cricket Equipment')">
+                Buy Now
+            </button>
+        </div>
+
+        <div class="product">
+            <img
+            src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=500"
+            alt="Badminton Racket">
+
+            <h3>Badminton Racket</h3>
+            <p class="price">₹499</p>
+
+            <button onclick="orderProduct('Badminton Racket')">
+                Buy Now
+            </button>
+        </div>
+
+        <div class="product">
+            <img
+            src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=500"
+            alt="Football">
+
+            <h3>Football</h3>
+            <p class="price">₹399</p>
+
+            <button onclick="orderProduct('Football')">
+                Buy Now
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- OFFER SECTION -->
+
+<section class="offer">
+
+    <h2>YOUR GAME. YOUR STYLE.</h2>
+
+    <p>
+        Discover your favourite sports products at Anika Sports.
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 ANIKA SPORTS & COSMETICS</p>
+    <p>All Rights Reserved</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function orderProduct(productName) {
+
+    alert("You selected: " + productName);
+
+}
+
+</script>
+
+</body>
+</html>
